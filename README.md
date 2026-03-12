@@ -1,16 +1,58 @@
-## Hi there 👋
+# Hi 👋, I'm Ahmed Asfour
 
-<!--
-**a7med3sfour099/a7med3sfour099** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Flutter Developer passionate about building high-performance, scalable mobile applications and clean user interfaces.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+- 📱 Flutter Developer building cross-platform mobile apps  
+- 🎨 Turning design ideas into responsive mobile UI  
+- ⚡ Focused on writing clean, maintainable, and scalable code  
+- 📚 Always learning new mobile development practices  
+
+---
+
+## 🛠️ Tech Stack
+
+### Mobile Development
+- Flutter
+- Dart
+
+### State Management
+- Provider
+- Bloc (Basics)
+
+### API & Data
+- REST APIs
+- JSON Parsing
+- HTTP Requests
+
+### Tools
+- Git
+- GitHub
+- Android Studio
+- VS Code
+- Figma
+
+---
+
+## 📌 Featured Projects
+
+### 💰 Split Bill App
+Mobile app to calculate and split expenses between users with real-time updates.
+
+### 📚 Books API App
+Fetches and displays books from an external API with dynamic UI rendering.
+
+### 🧠 Quiz App
+Interactive quiz application with scoring system and API-based questions.
+
+---
+
+## 📫 Connect With Me
+- GitHub: https://github.com/yourusername
+- LinkedIn: add-your-link
+
+---
+
+⭐ *Always working on improving my skills and building better mobile experiences.*
