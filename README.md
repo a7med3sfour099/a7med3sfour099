@@ -50,8 +50,8 @@ Interactive quiz application with scoring system and API-based questions.
 ---
 
 ## 📫 Connect With Me
-- GitHub: https://github.com/yourusername
-- LinkedIn: add-your-link
+- GitHub: https://github.com/a7med3sfour099
+- LinkedIn: https://www.linkedin.com/in/ahmed-asfour-559677358/
 
 ---
 
