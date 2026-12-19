@@ -1,13 +1,8 @@
 
 <div align="center">
-
-
-<div align="center">
-
+  
   <img src="./assets/ahmed-asfour-header.svg" alt="Ahmed Asfour" width="520" />
-
-</div>
-
+  
 ### Flutter Mobile App Developer
 
 Building modern, responsive, and user-focused mobile applications with Flutter & Dart.
